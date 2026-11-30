@@ -147,18 +147,95 @@ a{color:inherit}
 .foot .small{grid-column:1/-1;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.8125rem;color:var(--t3);border-top:1px solid var(--b1);padding-top:20px}
 .foot .small a{color:var(--t2)}
 
+
+/* ===== dobra escura: as tres origens ===== */
+.dark{position:relative;background:#1a0f22;color:#f7f2f9;overflow:hidden;padding:96px 0}
+.dark .glow{position:absolute;inset:0;background:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(141,13,227,.30),transparent 68%);pointer-events:none}
+.dark .grain{position:absolute;inset:0;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.055) 1px,transparent 1px);background-size:3px 3px;pointer-events:none}
+.dark .wrap{position:relative;z-index:1}
+.dark .kicker{color:#b0a2b5}
+.dark .stmt{color:#f7f2f9;max-width:24em}
+.dark .stmt em{color:#cba5fd}
+.org{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.org article{border:1px solid #3d2d4a;border-radius:16px;padding:26px;background:rgba(36,24,48,.6);display:flex;flex-direction:column}
+.org article.on{background:rgba(141,13,227,.14);border-color:#6b3f8f}
+.org .n{width:30px;height:30px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:.8125rem;font-weight:700;border:1px solid #52455a;color:#d3c8d7;margin-bottom:16px}
+.org article.on .n{background:var(--p);border-color:var(--p);color:#fff}
+.org h3{font-size:1.1875rem;font-weight:600;letter-spacing:-.01em;color:#f7f2f9}
+.org p{font-size:.9375rem;line-height:1.6;color:#c9bcd0;margin-top:8px}
+.org ul{list-style:none;margin-top:16px}
+.org li{font-size:.875rem;line-height:1.5;color:#c9bcd0;padding-left:16px;position:relative;margin-top:9px}
+.org li:before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:#6b3f8f}
+.org .onde{margin-top:auto;padding-top:18px;font-size:.8125rem;line-height:1.5;color:#b0a2b5;border-top:1px solid #3d2d4a}
+.org ul{margin-bottom:22px}
+.dkstrip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.dkstrip div{border:1px solid #3d2d4a;border-radius:14px;padding:20px 22px;background:rgba(36,24,48,.4);display:flex;align-items:baseline;gap:14px}
+.dkstrip b{font-size:2rem;font-weight:600;letter-spacing:-.03em;color:#f7f2f9;line-height:1}
+.dkstrip span{font-size:.875rem;line-height:1.5;color:#b0a2b5}
+
+/* ===== exemplo ao vivo ===== */
+.ex{border:1px solid var(--b1);border-radius:16px;overflow:hidden;background:var(--surface)}
+.ex table{width:100%;border-collapse:collapse;font-size:.9375rem}
+.ex th{text-align:left;font-size:.6875rem;text-transform:uppercase;letter-spacing:.08em;color:var(--t3);font-weight:600;padding:16px 20px 12px;border-bottom:1px solid var(--b2);white-space:nowrap}
+.ex td{padding:15px 20px;border-bottom:1px solid var(--b1);color:var(--t2);vertical-align:middle}
+.ex td b{color:var(--t1);font-weight:600}
+.ex td.n,.ex th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ex tr.sub td{background:var(--subtle);font-weight:600;color:var(--t1)}
+.ex tr:last-child td{border-bottom:none}
+.ex .ori{display:inline-block;border-radius:6px;padding:3px 9px;font-size:.75rem;font-weight:600;border:1px solid;white-space:nowrap}
+.ex .ori.c{background:#edf7ff;color:#1469a8;border-color:#a9d5f4}
+.ex .ori.f{background:#fff8df;color:#a45a00;border-color:#e8c769}
+.ex .ori.t{background:#eaf8f1;color:#147a52;border-color:#9cd9bd}
+.ex .cap{font-size:.8125rem;color:var(--t3);margin-left:10px}
+.exnote{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.exnote div{border:1px solid var(--b1);border-radius:14px;padding:22px;background:var(--surface)}
+.exnote h3{font-size:1rem;font-weight:600;margin-bottom:8px}
+.exnote p{font-size:.9375rem;line-height:1.6;color:var(--t2)}
+@media (max-width:767px){.ex{overflow-x:auto}.ex table{min-width:560px}.exnote{grid-template-columns:1fr}}
+
+/* ===== faixa de prova ===== */
+.prova{display:flex;flex-wrap:wrap;gap:12px 0;border:1px solid var(--b1);border-radius:16px;background:var(--canvas);margin-top:32px;overflow:hidden}
+.prova div{flex:1 1 180px;padding:22px 24px;border-left:1px solid var(--b1)}
+.prova div:first-child{border-left:0}
+.prova b{display:block;font-size:1.375rem;font-weight:600;letter-spacing:-.02em;color:var(--t1);line-height:1.2}
+.prova span{display:block;font-size:.8125rem;line-height:1.45;color:var(--t2);margin-top:6px}
+
+/* ===== perguntas ===== */
+.faqgrid{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:56px;align-items:start}
+.faq{max-width:none}
+.faq details{border-bottom:1px solid var(--b1)}
+.faq details:first-of-type{border-top:1px solid var(--b1)}
+.faq summary{list-style:none;cursor:pointer;display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding:22px 0;font-size:1.0625rem;font-weight:600;letter-spacing:-.01em;color:var(--t1)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary svg{flex:none;width:18px;height:18px;margin-top:4px;color:var(--t3);transition:transform 160ms}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq p{font-size:.9375rem;line-height:1.65;color:var(--t2);padding-bottom:22px;max-width:62em}
+
+.final.dk{background:#1a0f22;border-color:#2e1f3a;color:#f7f2f9;position:relative;overflow:hidden}
+.final.dk .glow{position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 25% 50%,rgba(141,13,227,.30),transparent 70%);pointer-events:none}
+.final.dk .grain{position:absolute;inset:0;opacity:.5;background-image:radial-gradient(rgba(255,255,255,.055) 1px,transparent 1px);background-size:3px 3px;pointer-events:none}
+.final.dk>div,.final.dk>a{position:relative;z-index:1}
+.final.dk .stmt{color:#f7f2f9}
+.final.dk .stmt em{color:#cba5fd}
+.final.dk p{color:#c9bcd0}
+
 /* responsivo */
 @media (max-width:1023px){
   .hero .hgrid{grid-template-columns:1fr;grid-template-areas:"copy" "form" "fan";gap:0}
   .hform{margin-top:28px}.hfan{margin-top:32px}
   .fan{aspect-ratio:4/3.1}
   .chap{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .org{grid-template-columns:1fr}
+  .dkstrip{grid-template-columns:1fr}
   .sample{grid-template-columns:1fr}
   .final{grid-template-columns:1fr;padding:40px}
+  .faqgrid{grid-template-columns:1fr;gap:28px}
 }
 @media (max-width:767px){
   .hero{padding:32px 0 64px}
   .fold{padding:64px 0}
+  .dark{padding:64px 0}
+  .org article{padding:22px}
   .form{padding:18px}
   .form .row{grid-template-columns:1fr}
   .form .actions .btn{width:100%}
@@ -238,12 +315,50 @@ a{color:inherit}
   </div>
 </section>
 
-<section class="fold neutral">
+<section class="dark">
+  <div class="glow"></div><div class="grain"></div>
   <div class="wrap">
-    <div class="nums">
-      <div><b>6</b><span>passos para ler a fatura de janeiro, do extrato de uso até a projeção do ano</span></div>
-      <div><b>3</b><span>origens para atribuir qualquer diferença: tributo, consumo e fornecedor</span></div>
-      <div><b>1</b><span>checklist de uma página, com dez perguntas para levar para a reunião</span></div>
+    <p class="kicker">A ideia do guia</p>
+    <h2 class="stmt">Toda diferença entre dezembro e janeiro vem de um destes três lugares. <em>Separá-las é o trabalho inteiro.</em></h2>
+    <div class="org">
+      <article class="on">
+        <div class="n">1</div>
+        <h3>Tributo</h3>
+        <p>Mudou para todos os fornecedores, na mesma data, sem ninguém decidir.</p>
+        <ul>
+          <li>A linha de PIS e Cofins virou CBS</li>
+          <li>Aparece na estrutura da nota, não no preço do serviço</li>
+          <li>Vale para o fornecedor nacional e para o importado</li>
+        </ul>
+        <p class="onde">Onde conferir: a nota fiscal, no bloco de tributos.</p>
+      </article>
+      <article>
+        <div class="n">2</div>
+        <h3>Consumo</h3>
+        <p>Você usou mais, ou usou diferente. A conta acompanha.</p>
+        <ul>
+          <li>Máquinas criadas, redimensionadas ou esquecidas ligadas</li>
+          <li>Crescimento de armazenamento e de backup</li>
+          <li>Tráfego de saída acima do mês anterior</li>
+        </ul>
+        <p class="onde">Onde conferir: o relatório de uso do seu provedor.</p>
+      </article>
+      <article>
+        <div class="n">3</div>
+        <h3>Fornecedor</h3>
+        <p>O preço mudou por uma decisão comercial, e janeiro é quando ela costuma aparecer.</p>
+        <ul>
+          <li>Reajuste anual de contrato</li>
+          <li>Fim de desconto de entrada ou de promoção</li>
+          <li>Item que saiu do pacote e virou linha separada</li>
+        </ul>
+        <p class="onde">Onde conferir: o contrato e a fatura de dezembro, lado a lado.</p>
+      </article>
+    </div>
+    <div class="dkstrip">
+      <div><b>6</b><span>passos para ler a fatura, do extrato de uso até a projeção do ano</span></div>
+      <div><b>14</b><span>páginas, com um exemplo resolvido linha a linha</span></div>
+      <div><b>1</b><span>checklist para levar para a reunião, feito para imprimir</span></div>
     </div>
   </div>
 </section>
@@ -268,14 +383,31 @@ a{color:inherit}
 <section class="fold neutral">
   <div class="wrap">
     <div class="intro">
-      <p class="kicker">Por dentro</p>
-      <h2 class="stmt">Três páginas do guia.</h2>
+      <p class="kicker">Um pedaço do guia</p>
+      <h2 class="stmt">A mesma operação, dois meses. <em>Com cada diferença atribuída à sua origem.</em></h2>
     </div>
-    <div class="sample">
-      <figure class="big"><div class="shot" style="background-image:var(--img-p10)"></div><figcaption><b>Um exemplo lado a lado.</b> Dos 25 pontos de aumento no serviço, 22 vieram de consumo e 3 de uma decisão do fornecedor. Nenhum veio da mudança de regime.</figcaption></figure>
+    <div class="ex">
+      <table>
+        <thead><tr><th>Item da fatura</th><th class="n">Dezembro</th><th class="n">Janeiro</th><th class="n">Diferença</th><th>Origem</th></tr></thead>
+        <tbody>
+          <tr><td><b>Compute</b></td><td class="n">100</td><td class="n">112</td><td class="n">+12</td><td><span class="ori c">Consumo</span><span class="cap">duas máquinas novas em 06/01</span></td></tr>
+          <tr><td><b>Armazenamento</b></td><td class="n">30</td><td class="n">31</td><td class="n">+1</td><td><span class="ori c">Consumo</span><span class="cap">crescimento normal</span></td></tr>
+          <tr><td><b>Tráfego de saída</b></td><td class="n">18</td><td class="n">27</td><td class="n">+9</td><td><span class="ori c">Consumo</span><span class="cap">carga de integração no fim do mês</span></td></tr>
+          <tr><td><b>Suporte</b></td><td class="n">12</td><td class="n">15</td><td class="n">+3</td><td><span class="ori f">Fornecedor</span><span class="cap">fim do desconto de entrada</span></td></tr>
+          <tr class="sub"><td>Serviço, subtotal</td><td class="n">160</td><td class="n">185</td><td class="n">+25</td><td>16% acima, nada disso é tributo</td></tr>
+          <tr><td><b>Tributos sobre o serviço</b></td><td class="n">PIS/Cofins</td><td class="n">CBS</td><td class="n"></td><td><span class="ori t">Tributo</span><span class="cap">mudou de regime em 01/01</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="exnote">
+      <div><h3>O que este exemplo mostra</h3><p>Dos 25 pontos de aumento no serviço, 22 vieram de consumo e 3 de uma decisão comercial do fornecedor. Nenhum veio da mudança de regime, que age sobre o bloco de tributos e não sobre o preço do serviço. Quem olhasse só o total atribuiria tudo ao imposto, e deixaria o desconto vencido passar em branco.</p></div>
+      <div><h3>Por que isso importa em janeiro</h3><p>É o mês em que reajuste anual, fim de promoção e troca de regime chegam juntos na mesma conta. Separados, cada um tem um dono: o tributo é do seu contador, o consumo é da sua equipe e o preço é uma conversa comercial. Números ilustrativos, para mostrar o formato.</p></div>
+    </div>
+
+    <div class="sample" style="margin-top:40px">
+      <figure class="big"><div class="shot" style="background-image:var(--img-p09)"></div><figcaption><b>Os seis passos.</b> Cada um com o que ter em mãos e quem resolve o que sobra.</figcaption></figure>
       <div class="col">
-        <figure><div class="shot" style="background-image:var(--img-p06)"></div><figcaption><b>As três origens.</b> Onde conferir cada uma.</figcaption></figure>
-        <figure><div class="shot" style="background-image:var(--img-p13)"></div><figcaption><b>O checklist.</b> Para levar para a reunião.</figcaption></figure>
+        <figure><div class="shot" style="background-image:var(--img-p13)"></div><figcaption><b>O checklist.</b> Dez perguntas e espaço para anotar.</figcaption></figure>
       </div>
     </div>
   </div>
@@ -292,15 +424,40 @@ a{color:inherit}
       <article><h3>A conta que a gente emite também mudou</h3><p>A CBS vale para todos os fornecedores. O que a Optidata controla é o resto: o custo da infraestrutura contratada é conhecido antes de o mês começar, a cobrança é na moeda local e o tráfego de saída está incluso.</p></article>
       <article><h3>Este guia não é consultoria tributária</h3><p>Ele mostra como ler a sua fatura de nuvem. Cálculo de alíquota, crédito e apuração continuam com o seu contador, e o guia diz isso em todas as páginas em que o assunto aparece.</p></article>
     </div>
+    <div class="prova">
+      <div><b>2009</b><span>Operando infraestrutura para empresas desde então</span></div>
+      <div><b>7.000+</b><span>Empresas com a infraestrutura sob nossa gestão</span></div>
+      <div><b>25.000+</b><span>Servidores em operação</span></div>
+      <div><b>SOC 2 Type II</b><span>E ISO 27001, na operação de cloud</span></div>
+      <div><b>2 países</b><span>Regiões no Brasil e nos Estados Unidos</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="fold neutral">
+  <div class="wrap">
+    <div class="faqgrid">
+    <div>
+      <p class="kicker">Antes de baixar</p>
+      <h2 class="stmt" style="margin-top:12px">Perguntas que costumam vir junto.</h2>
+    </div>
+    <div class="faq">
+      <details open><summary>Preciso mandar a minha fatura para receber o guia?<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 3.5v11M3.5 9h11"/></svg></summary><p>Não. O guia é um PDF e o download é imediato depois do formulário. Ele não pede nenhum documento seu, e os seis passos foram escritos para você aplicar sozinho, com a sua fatura na sua tela.</p></details>
+      <details><summary>A fatura da Optidata também mudou com o novo imposto?<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 3.5v11M3.5 9h11"/></svg></summary><p>Mudou. A CBS vale para todos os fornecedores, e a nossa nota segue a mesma regra que a dos outros. O que a Optidata controla é o resto da conta: o custo da infraestrutura contratada é conhecido antes de o mês começar, a cobrança é na moeda local e o tráfego de saída está incluso.</p></details>
+      <details><summary>O guia diz qual é a alíquota da CBS?<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 3.5v11M3.5 9h11"/></svg></summary><p>Não, e explica por quê: o percentual não estava fixado quando ele foi escrito. O método de leitura não depende disso. Você compara a sua fatura com a sua própria fatura anterior, item por item, e atribui cada diferença a uma origem.</p></details>
+      <details><summary>Vocês fazem consultoria tributária?<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 3.5v11M3.5 9h11"/></svg></summary><p>Não. Quem lê a sua fatura é um especialista em infraestrutura, e a leitura é sobre a conta de nuvem: o que você está pagando, por quê, e quanto disso tem a ver com o fornecedor. Decisões de crédito, regime e apuração são do seu contador.</p></details>
+    </div>
+    </div>
   </div>
 </section>
 
 <section class="fold neutral" style="padding-top:0;background:var(--surface)">
   <div class="wrap">
-    <div class="final">
+    <div class="final dk">
+      <div class="glow"></div><div class="grain"></div>
       <div>
-        <h2 class="stmt">Prefere que alguém leia a fatura com você?</h2>
-        <p>Baixe o guia e aplique os seis passos por conta própria. Se quiser companhia, um especialista em cloud da Optidata faz a leitura com o seu time e mostra como a mesma operação fica na nossa cloud, com custo previsível, cobrança na moeda local e tráfego de saída incluso.</p>
+        <h2 class="stmt">Baixe o guia. <em>E, se quiser, não leia a fatura sozinho.</em></h2>
+        <p>Os seis passos foram escritos para você aplicar sozinho, com a sua fatura na sua tela. Se preferir companhia, um especialista em cloud da Optidata faz a leitura com o seu time e mostra como a mesma operação fica na nossa cloud, com custo previsível, cobrança na moeda local e tráfego de saída incluso.</p>
       </div>
       <a class="btn lg" href="#form">Receber o guia</a>
     </div>
